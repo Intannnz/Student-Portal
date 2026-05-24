@@ -1,0 +1,30 @@
+body.bg-soft {
+    background: linear-gradient(180deg, #f7f9fc 0%, #eef3ff 100%);
+    min-height: 100vh;
+}
+
+.navbar-glass {
+    background: linear-gradient(90deg, #0d6efd 0%, #6f42c1 100%);
+}
+
+.login-card,
+.stat-card,
+.chart-card,
+.task-card {
+    border-radius: 1.25rem;
+}
+
+.icon-badge {
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+    display: grid;
+    place-items: center;
+    font-size: 1.2rem;
+}
+
+.footer-clean {
+    background: rgba(255,255,255,.7);
+    border-top: 1px solid rgba(0,0,0,.08);
+    backdrop-filter: blur(8px);
+}
